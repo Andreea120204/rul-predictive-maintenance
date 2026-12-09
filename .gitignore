@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Date (se descarca separat) si artefacte generate de pipeline
+data/raw/*
+!data/raw/cmapss/
+data/raw/cmapss/*
+!data/raw/cmapss/.gitkeep
+data/processed_*/
+models_*/
+reports/
+
+# Diverse
+.DS_Store
+.ipynb_checkpoints/
